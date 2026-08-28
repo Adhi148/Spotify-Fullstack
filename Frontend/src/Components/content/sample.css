@@ -1,0 +1,48 @@
+.main-content-box{
+    transition: all 0.3s ease;
+}
+
+.main-content-box:hover{
+    background-color: #1f1f1f;
+}
+
+.play-button{
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+
+.main-content-box:hover .play-button {
+    bottom: 10px;
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.table-row:hover {
+    background-color: #282828;
+    cursor: pointer;
+}
+
+.play-icon{
+    position: absolute ;
+    display: none !important;
+    font-size: 22px !important;
+}
+
+.table-row:hover .play-icon{
+    display: block !important;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.table-row:hover .table-number{
+    display: none !important;
+}
+
+.song-name-box{
+    opacity: 0;
+    position: fixed;
+    width: 70.4%;
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
