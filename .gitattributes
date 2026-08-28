@@ -1,1 +1,4 @@
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+# Tell GitHub to ignore CSS and HTML files when calculating repository language stats
+*.css linguist-detectable=false
+*.html linguist-detectable=false
